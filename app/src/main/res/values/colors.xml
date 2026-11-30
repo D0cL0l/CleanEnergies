@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="white">#ffffff</color>
     <color name="naranja">#ED330D</color>
     <color name="verde">#166537</color>
     <color name="amarillo">#DCA30C</color>
